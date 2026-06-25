@@ -1,0 +1,617 @@
+body {
+    background: #000;
+    font-family: Tahoma, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+ 
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: red;
+}
+
+.logo a {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.list a {
+    text-decoration: none;
+    color: white;
+}
+
+.list a:hover {
+    color: red;
+    text-shadow: 0 0 70px rgb(255, 0, 81), 0 0 70px rgb(255, 7, 36);
+}
+
+
+
+.list {
+    list-style: none;
+    display: flex;
+    align-items: center; /* Центрируем по вертикали */
+    gap: 20px;           /* Одинаковый отступ между ссылками */
+    margin: 0;           /* Убираем лишние отступы */
+    padding: 0;          /* Убираем тот самый padding-right: 30% */
+}
+
+.header {
+    display: flex;
+    justify-content: space-between; /* Логотип слева, профиль справа, меню в центре */
+    align-items: center;
+    padding: 20px 5%;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: #222; /* Темный фон под стать сайту */
+    border-radius: 20px;
+    padding: 5px 15px;
+    margin: 0 20px;
+    border: 1px solid #444;
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    color: white;
+    outline: none;
+    padding: 5px;
+    width: 100px; /* Можно увеличить при нажатии через переход */
+    transition: width 0.3s;
+}
+
+.search-box input:focus {
+    width: 200px;
+}
+
+.search-box button {
+    background: transparent;
+    border: none;
+    color: #e21a22; /* Твой красный акцент */
+    cursor: pointer;
+}
+
+
+
+.btn {
+    color: white;
+    font-weight: bold;
+    background-color: red;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 25px;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.5s;
+    background-size: 200% auto;
+    box-shadow: 0 0 5px #ff8d8d;
+    background-image: linear-gradient(to right, red 0%, #7f0000 51%, #380202 100%);
+}
+
+.btn:hover {
+    background-position: right center;
+}
+
+.main {
+    margin-top: 8%;
+}
+
+.main-text {
+    text-align: column;
+    color: white;
+}
+
+.main img {
+    width: 30%;
+    border-radius: 7px;
+    box-shadow: 0 0 20px #b6b6b6;
+}
+
+.main-block {
+    display: flex;            
+    justify-content: space-between; 
+    align-items: center;      
+    gap: 20px;                
+}
+
+.main-text {
+    flex: 1;                 
+    text-align: left;         
+}
+
+.main-block img {
+    width: 350px;             
+    height: auto;             
+    border-radius: 20px;      
+}
+
+.hero-description {
+    font-size: 16px;
+    line-height: 1.5;   /* Расстояние между строками */
+    color: #ccc;        /* Светло-серый цвет, чтобы не отвлекал от заголовка */
+    margin: 20px 0;     /* Отступы сверху и снизу */
+    max-width: 500px;   /* Чтобы текст не растягивался на весь экран */
+    display: -webkit-box;
+    overflow: hidden;
+}
+
+.hero-buttons a {
+    text-decoration: none; /* Убирает подчеркивание */
+    color: inherit;        /* Оставляет цвет текста таким, какой был у кнопки */
+    display: inline-block; /* Чтобы ссылка не ломала размеры кнопки */
+}
+
+.hero-genre {
+    color: #e21a22;     /* Выделим жанр красным */
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.main-text h1 {
+    font-size: 45px;
+}
+
+.main-text p {
+    font-size: 15px;
+}
+
+.watch-now {
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+    padding: 10px 2px;
+    transition: .2s linear;
+    border: none;
+    background-color: red;
+    background-image: linear-gradient(to right, red 0%, #ff8d8d 75%, #f16b6b 100%);
+    box-shadow: 0 0px 15px 0 rgb(253, 60, 98);
+    transition: 0.5s;
+    cursor: pointer;
+    font-weight: bold;
+    
+}
+
+.watch-now:hover {
+    transform: translate(0,1px);
+    box-shadow: 0 0px 40px 0 rgba(253, 60, 98, 1);
+}
+
+
+
+.add-to-list {
+    border-radius: 0px;
+    padding: 10px 2px;
+    transition: .2s linear;
+    margin-top: 15px;
+    margin-left: 15px;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    background: transparent;
+    border: 2px solid #fff;
+    cursor: pointer;
+}
+
+.add-to-list:hover {
+    transform: translate(0,1px);
+    box-shadow: 0 0px 40px 0 rgba(200, 200, 200, 1);
+}
+
+.row-cont {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important; /* Принудительно влево */
+    gap: 30px !important; /* Четкий отступ между всеми карточками */
+    margin-top: 20px;
+    width: 100%;
+}
+
+.top-text h1 {
+    margin-top: 25px;
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.top-text h1 span {
+    color: red;
+}
+
+.main-img {
+    width: 200px; /* Фиксируем ширину карточки */
+    position: relative;
+}
+
+.main-img a {
+    display: block;
+    width: 100%; /* Ссылка занимает только 200px ширины родителя */
+    text-decoration: none;
+    color: inherit;
+}
+
+.main-img img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    display: block;
+}
+
+.main-img h1 {
+    color: white;
+    font-size: 20px;
+}
+
+.main-img p {
+    color: grey;
+    font-size: 13px;
+    margin-bottom: 30%;
+}
+
+
+.footer {
+    width: 100%;
+    margin-top: 50px;
+}
+
+.title {
+    color: white;
+}
+
+.title span {
+    color: red;
+}
+
+.title-list {
+    color: grey;
+    font-size: 20px;
+    list-style: none;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.footer-column h1 {
+    display: flex;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer-column li{
+    font-size: 12px;
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 200px;
+}
+
+.profile-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-icon {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    border-radius: 50%;
+    margin: 0 10px;
+}
+
+.prof {
+    list-style: none;
+}
+
+
+
+/* Фон затемнения */
+.modal-overlay {
+    display: none; /* Скрыто по умолчанию */
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+    align-items: center; justify-content: center;
+}
+
+/* Само окно */
+.modal-overlay {
+    display: none; 
+    position: fixed; 
+    top: 0; left: 0; 
+    width: 100%; height: 100%; 
+    background: rgba(0, 0, 0, 0.9); 
+    z-index: 10000; 
+    align-items: center; 
+    justify-content: center;
+}
+
+.modal-overlay.active {
+    display: flex !important;
+}
+
+/* Само окно */
+.modal-content {
+    background: #111; 
+    border: 1px solid #333; 
+    padding: 30px; 
+    border-radius: 15px; 
+    width: 400px; 
+    text-align: center; 
+    color: white; 
+    
+}
+
+.modal-title {
+    color: white;
+    margin-top: 0; 
+    border-bottom: 1px solid #222; 
+    padding-bottom: 15px; 
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+
+
+.modal-title span {
+    color: white;
+}
+
+.modal-text {
+    margin: 25px 0; 
+    font-weight: bold;
+}
+
+.modal-buttons {
+    display: flex; 
+    gap: 15px; 
+    justify-content: center;
+}
+
+/* Кнопки внутри окна */
+.btn-cancel {
+    background: #333; 
+    color: white; 
+    border: none; 
+    padding: 12px 25px; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-weight: bold;
+}
+
+.btn-cancel:hover {
+    transform: translate(0,1px);
+    box-shadow: 0 0px 40px 0 rgb(158, 158, 158);
+     transition: all 0.3s ease; 
+
+}
+
+.btn-confirm {
+    background: linear-gradient(to right, red 0%, #ff8d8d 75%, #f16b6b 100%);
+    color: rgb(255, 255, 255); 
+    padding: 12px 25px; 
+    border-radius: 8px; 
+    font-weight: bold; 
+    text-decoration: none;
+    transition: background 0.3s;
+    cursor: pointer;
+}
+
+.btn-confirm:hover {
+   transform: translate(0,1px);
+    box-shadow: 0 0px 40px 0 rgba(253, 60, 98, 1);
+     transition: all 0.3s ease; 
+}
+
+.modal-overlay {
+    display: none; /* Скрыто по умолчанию */
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 99999; /* Очень высокий приоритет */
+    align-items: center;
+    justify-content: center;
+}
+
+/* Когда добавили класс active через JS */
+.modal-overlay.active {
+    display: flex !important;
+}
+
+.player {
+    display: flex;          /* Включаем гибкую верстку */
+    justify-content: center; /* Центрируем по горизонтали */
+    align-items: center;     /* Центрируем по вертикали (если нужно) */
+    margin-top: 30px;        /* Отступ сверху от описания фильма */
+    width: 100%;             /* Растягиваем контейнер на всю ширину страницы */
+}
+
+.player iframe {
+    border-radius: 12px;     /* Немного закруглим углы плеера для красоты */
+    box-shadow: 0 0 20px rgba(0,0,0,0.5); /* Добавим легкую тень */
+}
+
+.back-btn {
+    display: inline-block;
+    color: #e63946; /* Твой фирменный красный */
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 30px;
+    padding: 8px 15px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: rgba(230, 57, 70, 0.1); /* Легкий красный фон при наведении */
+    border-color: #e63946;
+    transform: translateX(-5px); /* Кнопка чуть сдвигается влево */
+}
+
+.back-btn .arrow {
+    margin-right: 5px;
+}
+
+.player {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin: 50px auto;
+    width: fit-content;
+    padding: 2px; /* Сделал рамку чуть тоньше и деликатнее */
+    /* Цвета: глубокий серый и черный, без резкого белого */
+    background: linear-gradient(45deg, #1a1a1a, #444444, #000000, #333333, #1a1a1a);
+    background-size: 400%;
+    border-radius: 15px;
+    z-index: 1;
+    animation: calm-glowing 15s ease-in-out infinite; /* Увеличил время и добавил плавность */
+}
+
+.player::before {
+    content: '';
+    position: absolute;
+    top: -1px; left: -1px;
+    z-index: -1;
+    filter: blur(25px); /* Увеличил размытие, чтобы свечение было более туманным */
+    width: calc(100% + 2px);
+    height: calc(100% + 2px);
+    background: linear-gradient(45deg, #1a1a1a, #444444, #000000, #333333, #1a1a1a);
+    background-size: 400%;
+    animation: calm-glowing 15s ease-in-out infinite;
+    opacity: 0.4; /* Снизил яркость до минимума, чтобы не отвлекало */
+    border-radius: 17px;
+}
+
+/* Анимация стала более плавной за счет ease-in-out */
+@keyframes calm-glowing {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.add-fav-btn {
+    border-radius: 0px;
+    padding: 10px 2px;
+    transition: .2s linear;
+    margin-top: 15px;
+    margin-left: 15px;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    background: transparent;
+    border: 2px solid #fff;
+    cursor: pointer;
+}
+
+.add-fav-btn:hover {
+    transform: translate(0,1px);
+    box-shadow: 0 0px 40px 0 rgba(200, 200, 200, 1);
+}
+
+/* Стиль для кнопки, если фильм уже добавлен */
+.add-fav-btn.already-added {
+    background: #333;
+    color: #888;
+    border: 1px solid #444;
+}
+
+.add-fav-btn.already-added:hover {
+    background: #444;
+    color: #fff;
+    box-shadow: none;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+    align-items: start; /* Чтобы карточки не растягивались по высоте самой длинной */
+}
+
+/* Сама карточка */
+.movies-grid {
+    display: grid;
+    /* Это заставит браузер делать ровно 5 колонок одинаковой ширины */
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 20px; /* Расстояние между карточками */
+    margin-top: 30px;
+    align-items: start;
+}
+
+/* Сама карточка */
+.movie-card {
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 100%; /* Занимает всю ширину своей колонки */
+    box-sizing: border-box;
+}
+
+/* Картинка внутри карточки */
+.movie-card img {
+    width: 100%;
+    height: 280px; /* Фиксируем высоту, чтобы все были в один уровень */
+    object-fit: cover; /* Обрезает лишнее, не растягивая */
+    border-radius: 8px;
+}
+
+/* Название фильма */
+.movie-card h3 {
+    font-size: 14px;
+    color: white;
+    text-align: center;
+    margin: 15px 0;
+    min-height: 35px; /* Чтобы кнопки удаления стояли на одном уровне */
+}
+
+.modal-large {
+    width: 650px !important; /* Увеличиваем ширину */
+    max-width: 90%;
+    padding: 40px !important; /* Больше отступов внутри */
+}
+
+/* На всякий случай убедимся, что заголовок в окне выглядит солидно */
+.modal-large .modal-title {
+    font-size: 24px;
+    color: #e63946;
+}
